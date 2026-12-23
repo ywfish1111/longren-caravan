@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>塔羅占卜｜龍人商隊</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <!-- 導覽列：三頁都一樣，class="now" 標示目前在哪一頁 -->
+  <header>
+    <a href="index.html" class="logo"><img src="img/logo.webp" alt="龍人商隊"></a>
+    <nav>
+      <ul>
+      <li><a href="index.html">首頁<small>Home</small></a></li>
+      <li><a href="world.html">世界與角色<small>World</small></a></li>
+      <li><a href="tarot.html" class="now">塔羅占卜<small>Tarot</small></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="table">
+    <h1>塔羅占卜</h1>
+    <p id="hint">龍人出發前會先抽牌。想著你的旅途，選擇要抽幾張。</p>
+
+    <!-- 選擇張數 -->
+    <div id="choose">
+      <img src="img/cards/back.webp" alt="塔羅牌卡背" class="deck">
+      <button class="btn light draw" data-count="1">抽一張：今日運勢</button>
+      <button class="btn light draw" data-count="3">抽三張：啟程、途中、抵達</button>
+    </div>
+
+    <!-- 牌會由 tarot.js 放進這裡 -->
+    <div id="cards"></div>
+
+    <button id="again" class="btn light">收牌，再抽一次</button>
+  </main>
+
+
+  <footer>
+    <img src="img/logo-white.webp" alt="龍人商隊 Dragonfolk caravan">
+    <p>原創奇幻經商 RPG，開發中。角色、世界觀與美術：黃魚 YellowFish</p>
+    <p>本網站為網頁設計課程作業</p>
+  </footer>
+
+  <script src="js/cards.js"></script>
+  <script src="js/tarot.js"></script>
+</body>
+</html>

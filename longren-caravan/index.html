@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>龍人商隊｜官方網站</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <!-- 導覽列：三頁都一樣，class="now" 標示目前在哪一頁 -->
+  <header>
+    <a href="index.html" class="logo"><img src="img/logo.webp" alt="龍人商隊"></a>
+    <nav>
+      <ul>
+      <li><a href="index.html" class="now">首頁<small>Home</small></a></li>
+      <li><a href="world.html">世界與角色<small>World</small></a></li>
+      <li><a href="tarot.html">塔羅占卜<small>Tarot</small></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 第一區：主視覺 -->
+  <section class="hero">
+    <h1><img src="img/logo.webp" alt="龍人商隊 Dragonfolk caravan"></h1>
+    <p>車隊就是家，信用就是命。<br>聖歷 5309 年秋天，<br>跟著龍人的車隊走過煜爚大地。</p>
+    <a href="tarot.html" class="btn">占卜這趟旅途</a>
+  </section>
+
+  <!-- 第二區：左邊大圖，右邊消息列表 -->
+  <section class="news wrap">
+    <a href="tarot.html" class="banner">
+      <img src="img/banner.webp" alt="桌上三張塔羅牌，中間翻開的是星幣王牌">
+      <span>出發之前，先抽一張牌</span>
+    </a>
+    <div>
+      <h2>開發消息</h2>
+      <ul class="news-list">
+        <li><b>美術</b><p>公開 11 張角色與生物設定圖</p><time>2026-12-18</time></li>
+        <li><b>世界</b><p>世界正式定名為「煜爚大地」</p><time>2026-12-03</time></li>
+        <li><b>世界</b><p>煜爚大地全圖完成</p><time>2026-12-02</time></li>
+        <li><b>系統</b><p>塔羅事件牌定為七大類、33 種事件</p><time>2026-11-23</time></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 第三區：遊戲特色，點下面的小圖會換上面的內容 -->
+  <section class="feature">
+    <div class="wrap feature-box">
+      <img id="f-img" src="img/f-town.webp" alt="遊戲畫面">
+      <div id="f-text">
+        <h2 id="f-title">走訪各地城鎮</h2>
+        <p id="f-desc">帶著商隊走進城鎮，和鎮上的人對話、接下任務。每個地方有不同的居民、店家和故事。</p>
+      </div>
+    </div>
+    <div class="wrap thumbs">
+      <button class="thumb on" data-id="0"><img src="img/f-town.webp" alt="">走訪各地城鎮</button>
+      <button class="thumb" data-id="1"><img src="img/f-shop.webp" alt="">低買高賣，跟店家議價</button>
+      <button class="thumb" data-id="2"><img src="img/f-quest.webp" alt="">承接委託</button>
+      <button class="thumb" data-id="3"><img src="img/f-book.webp" alt="">用一本帳本管理商隊</button>
+    </div>
+  </section>
+
+  <!-- 第四區：通往世界與角色頁 -->
+  <section class="gate">
+    <h2>走進煜爚大地</h2>
+    <p>看看這個世界的地圖、四種龍人，還有你會遇見的人。</p>
+    <a href="world.html" class="btn light">前往世界與角色</a>
+  </section>
+
+
+  <footer>
+    <img src="img/logo-white.webp" alt="龍人商隊 Dragonfolk caravan">
+    <p>原創奇幻經商 RPG，開發中。角色、世界觀與美術：黃魚 YellowFish</p>
+    <p>本網站為網頁設計課程作業</p>
+  </footer>
+
+  <script src="js/home.js"></script>
+</body>
+</html>
